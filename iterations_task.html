@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <span>map:</span><p id="para"></p>
+    <span>filter:</span><p id="para2"></p>
+    <span>reduce:</span><p id="para3"></p>
+    <span>find values greater than 10 in an array</span>:</span><p id="para4"></p>
+     <span>check:</span><p id="para5"></p>
+  
+    <span></span>
+    <script>
+        let num=[1,2,3,4,5];
+        let result_map=num.map(x=>x*2);
+        document.getElementById("para").innerHTML=result_map;
+        let arr=[1,2,3,4,5,6,7,8,9,10];
+        let result_filter=arr.filter(x=>x%2==0);
+        document.getElementById("para2").innerHTML=result_filter;
+        let numbers=[12,13,14,15];
+        let result_numbers=numbers.reduce((total,x)=>total+x,0)
+        document.getElementById("para3").innerHTML=result_numbers;
+        let find=numbers.find(n=>n>10);
+        document.getElementById("para4").innerHTML=find;
+        let check=numbers.includes(12);
+        let check1=numbers.includes(20);
+        document.getElementById("para5").innerHTML = 
+    "12 present: " + check + "<br>" + 
+    "20 present: " + check1;
+    </script>
+</body>
+</html>
