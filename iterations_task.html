@@ -15,18 +15,18 @@
     <span></span>
     <script>
         let num=[1,2,3,4,5];
-        let result_map=num.map(x=>x*2);
+        let result_map=num.map(x=>x*2);    //map
         document.getElementById("para").innerHTML=result_map;
         let arr=[1,2,3,4,5,6,7,8,9,10];
-        let result_filter=arr.filter(x=>x%2==0);
+        let result_filter=arr.filter(x=>x%2==0);     //filter
         document.getElementById("para2").innerHTML=result_filter;
         let numbers=[12,13,14,15];
-        let result_numbers=numbers.reduce((total,x)=>total+x,0)
+        let result_numbers=numbers.reduce((total,x)=>total+x,0)   //reduce
         document.getElementById("para3").innerHTML=result_numbers;
-        let find=numbers.find(n=>n>10);
+        let find=numbers.find(n=>n>10);                           //find
         document.getElementById("para4").innerHTML=find;
         let check=numbers.includes(12);
-        let check1=numbers.includes(20);
+        let check1=numbers.includes(20);                        //includes
         document.getElementById("para5").innerHTML = 
     "12 present: " + check + "<br>" + 
     "20 present: " + check1;
